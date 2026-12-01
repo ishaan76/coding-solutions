@@ -34,7 +34,7 @@ Explanation: Employee has id 101 and salary 50000. SalesEmployee inherits id and
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-01T17:15:11.898Z  
+**Submitted:** 2026-12-01T17:15:17.115Z  
 
 ```py
 class Employee:
