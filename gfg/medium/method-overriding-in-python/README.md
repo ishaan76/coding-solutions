@@ -45,7 +45,7 @@ Explanation: Employee returns its own info string. SalesEmployee has sales 0, an
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-01T17:11:43.475Z  
+**Submitted:** 2026-12-01T17:11:49.069Z  
 
 ```py
 class Employee:
