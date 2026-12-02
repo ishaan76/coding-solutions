@@ -34,7 +34,7 @@ Explanation : The decimal equivalent of the binary number 100001 is 25 + 20 = 33
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-02T07:48:01.875Z  
+**Submitted:** 2026-12-02T07:48:10.140Z  
 
 ```py
 class Solution:
