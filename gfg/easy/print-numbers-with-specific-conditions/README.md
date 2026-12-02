@@ -35,7 +35,7 @@ When 7 is encountered, the loop terminates (break).
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-02T07:47:03.665Z  
+**Submitted:** 2026-12-02T07:46:58.038Z  
 
 ```py
 class Solution:
