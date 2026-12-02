@@ -31,7 +31,7 @@ Explanation: The single integer in the array is printed on a new line.
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-02T07:45:52.356Z  
+**Submitted:** 2026-12-02T07:45:59.112Z  
 
 ```py
 class Solution:
